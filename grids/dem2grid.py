@@ -11,7 +11,7 @@ from PyQt5.QtCore import *
 # spacing between grid nodes in map coordinates
 spacing = .001
 # load and validate the raster layer
-rasterLyr = QgsRasterLayer("/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif", "lidar")
+rasterLyr = QgsRasterLayer("~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif", "lidar")
 rasterLyr.isValid()
 # get coordinate reference system and extent from raster layer
 rpr = rasterLyr.dataProvider()
