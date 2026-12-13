@@ -1,12 +1,13 @@
 import tkinter as tk
 from tkinter import simpledialog
+import os
 import requests
 import matplotlib.pyplot as plt
 from datetime import datetime, timedelta
 import matplotlib.dates as mdates
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
-API_KEY = "5bb807aa6801fb968f03ff422480c568"
+API_KEY = os.environ.get("OPENWEATHERMAP_API_KEY", "")
 
 def get_weather(zip_code):
     response = requests.get(f"http://api.openweathermap.org/data/2.5/forecast?zip={zip_code},us&appid={API_KEY}&units=imperial")
